@@ -7,11 +7,20 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:rainwatch-1796428800000-0@rainwatch.local
-DTSTAMP:20261130T205733Z
+DTSTAMP:20261201T094944Z
 DTSTART:20261205T000000Z
 DTEND:20261205T120000Z
-SUMMARY:Rain likely (93%)
-DESCRIPTION:Probability of precipitation reaches 93% (threshold 40%) for Croton-on-Hudson, NY. Source: National Weather Service hourly forecast.
+SUMMARY:Rain likely (97%)
+DESCRIPTION:Probability of precipitation reaches 97% (threshold 40%) for Croton-on-Hudson, NY. Source: National Weather Service hourly forecast.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rainwatch-1796623200000-1@rainwatch.local
+DTSTAMP:20261201T094944Z
+DTSTART:20261207T060000Z
+DTEND:20261207T210000Z
+SUMMARY:Rain likely (72%)
+DESCRIPTION:Probability of precipitation reaches 72% (threshold 40%) for Croton-on-Hudson, NY. Source: National Weather Service hourly forecast.
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
